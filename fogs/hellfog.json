@@ -1,0 +1,42 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "bzc:nether_hell_fog"
+    },
+
+    "distance": {
+      "air": {
+        "fog_start": 40.0,
+        "fog_end": 180.0,
+        "fog_color": "#8E2A14",
+        "render_distance_type": "fixed"
+      }
+    },
+
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.22,
+          "uniform": false,
+          "max_density_height": 48,
+          "zero_density_height": 160
+        }
+      },
+
+      "media_coefficients": {
+        "air": {
+          "scattering": [0.090, 0.045, 0.018],
+          "absorption": [0.010, 0.030, 0.070]
+        }
+      },
+
+      "henyey_greenstein_g": {
+        "air": {
+          "henyey_greenstein_g": 0.18
+        }
+      }
+    }
+  }
+}
+

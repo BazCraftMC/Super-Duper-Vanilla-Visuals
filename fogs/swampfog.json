@@ -1,0 +1,64 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "bzc:swamp_fog"
+    },
+
+    "distance": {
+      "air": {
+        "fog_start": 0.68,
+        "fog_end": 0.92,
+        "fog_color": "#B9C2A8",
+        "render_distance_type": "render"
+      },
+
+      "water": {
+        "fog_start": 0.0,
+        "fog_end": 55.0,
+        "fog_color": "#3A4A36",
+        "render_distance_type": "fixed"
+      },
+
+      "weather": {
+        "fog_start": 0.62,
+        "fog_end": 0.88,
+        "fog_color": "#8F9A80",
+        "render_distance_type": "render"
+      }
+    },
+
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.060,
+          "uniform": false,
+          "max_density_height": 95,
+          "zero_density_height": 160
+        },
+
+        "water": {
+          "max_density": 0.90,
+          "uniform": true
+        }
+      },
+
+      "media_coefficients": {
+        "air": {
+          "scattering": [0.055, 0.065, 0.050],
+          "absorption": [0.012, 0.010, 0.016]
+        }
+      },
+
+      "henyey_greenstein_g": {
+        "air": {
+          "henyey_greenstein_g": 0.28
+        },
+        "water": {
+          "henyey_greenstein_g": 0.30
+        }
+      }
+    }
+  }
+}
+

@@ -1,0 +1,42 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "bzc:nether_soul_fog"
+    },
+
+    "distance": {
+      "air": {
+        "fog_start": 32.0,
+        "fog_end": 120.0,
+        "fog_color": "#7E8F97",
+        "render_distance_type": "fixed"
+      }
+    },
+
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.24,
+          "uniform": false,
+          "max_density_height": 36,
+          "zero_density_height": 120
+        }
+      },
+
+      "media_coefficients": {
+        "air": {
+          "scattering": [0.030, 0.055, 0.070],
+          "absorption": [0.050, 0.060, 0.045]
+        }
+      },
+
+      "henyey_greenstein_g": {
+        "air": {
+          "henyey_greenstein_g": 0.12
+        }
+      }
+    }
+  }
+}
+

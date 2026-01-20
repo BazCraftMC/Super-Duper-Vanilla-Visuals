@@ -1,0 +1,105 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "bzc:plains_fog"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.82,
+        "fog_end": 1.00,
+        "fog_color": "#F2E6D8",
+        "render_distance_type": "render"
+      },
+      "water": {
+        "fog_start": 0.0,
+        "fog_end": 125.0,
+        "fog_color": "#2A4868",
+        "render_distance_type": "fixed"
+      },
+      "weather": {
+        "fog_start": 0.68,
+        "fog_end": 0.92,
+        "fog_color": "#454851",
+        "render_distance_type": "render"
+      },
+      "labzc": {
+        "fog_start": 0.0,
+        "fog_end": 8.0,
+        "fog_color": "#FF6B1A",
+        "render_distance_type": "fixed"
+      },
+      "powder_snow": {
+        "fog_start": 0.0,
+        "fog_end": 6.5,
+        "fog_color": "#E8F2FF",
+        "render_distance_type": "fixed"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.048,
+          "uniform": false,
+          "max_density_height": 72,
+          "zero_density_height": 225
+        },
+        "water": {
+          "max_density": 0.0,
+          "uniform": true
+        },
+        "weather": {
+          "max_density": 0.25,
+          "uniform": true
+        },
+        "labzc": {
+          "max_density": 0.85,
+          "uniform": true
+        },
+        "powder_snow": {
+          "max_density": 0.70,
+          "uniform": true
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [0.105, 0.082, 0.062],
+          "absorption": [0.018, 0.022, 0.032]
+        },
+        "water": {
+          "scattering": [0.0, 0.0, 0.0],
+          "absorption": [0.0, 0.0, 0.0]
+        },
+        "weather": {
+          "scattering": [0.180, 0.175, 0.170],
+          "absorption": [0.045, 0.048, 0.052]
+        },
+        "labzc": {
+          "scattering": [0.420, 0.280, 0.140],
+          "absorption": [0.180, 0.220, 0.320]
+        },
+        "powder_snow": {
+          "scattering": [0.280, 0.290, 0.310],
+          "absorption": [0.055, 0.052, 0.048]
+        }
+      },
+      "henyey_greenstein_g": {
+        "air": {
+          "henyey_greenstein_g": 0.38
+        },
+        "water": {
+          "henyey_greenstein_g": 0.35
+        },
+        "weather": {
+          "henyey_greenstein_g": 0.58
+        },
+        "labzc": {
+          "henyey_greenstein_g": 0.65
+        },
+        "powder_snow": {
+          "henyey_greenstein_g": 0.72
+        }
+      }
+    }
+  }
+}
